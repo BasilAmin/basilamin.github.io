@@ -1,0 +1,56 @@
+GENERAL BOOKS
+
+Read
+- Elon Musk – Walter Isaacson
+- 1984 – George Orwell
+- The Art of War – Sun Tzu
+- The Demon-Haunted World: Science as a Candle in the Dark – Carl Sagan
+
+Not Read
+- Thinking, Fast and Slow – Daniel Kahneman
+- Superintelligence – Nick Bostrom
+- Blood Meridian – Cormac McCarthy
+- The Sealed Nectar – Safiur Rahman Mubarakpuri
+- Brave New World – Aldous Huxley
+- The Lean Startup – Eric Ries
+- Meditations – Marcus Aurelius
+- Principles – Ray Dalio
+- Grit – Angela Duckworth
+- Outliers – Malcolm Gladwell
+- Deep Work – Cal Newport
+- Emotional Intelligence – Daniel Goleman
+- The 48 Laws of Power – Robert Greene
+- The Laws of Human Nature – Robert Greene
+- Win Every Argument – Mehdi Hasan
+- The Art of Doing Science and Engineering – Richard Hamming
+- Zero to One – Peter Thiel
+- Hackers & Painters – Paul Graham
+- The Hard Thing About Hard Things – Ben Horowitz
+- The Beginning of Infinity – David Deutsch
+- Gödel, Escher, Bach – Douglas Hofstadter
+- The Making of the Atomic Bomb – Richard Rhodes
+- Surely You're Joking, Mr. Feynman! – Richard Feynman
+- What If? – Randall Munroe
+- How To – Randall Munroe
+- Superforecasting – Philip Tetlock & Dan Gardner
+- Algorithms to Live By – Brian Christian & Tom Griffiths
+- The Selfish Gene – Richard Dawkins
+- The Structure of Scientific Revolutions – Thomas Kuhn
+- Poor Charlie's Almanack – Charlie Munger
+
+TEXTBOOKS
+
+Read
+- How to Solve It – George Pólya
+- Art of Problem Solving, Volume 1 – Sandor Lehoczky & Richard Rusczyk (partly read)
+
+Not Read
+- Art of Problem Solving, Volume 2 – Sandor Lehoczky & Richard Rusczyk
+- Physics for Scientists and Engineers – Raymond A. Serway & John W. Jewett
+- Electronic Circuits and Systems – Owen Bishop
+- Structures: Or Why Things Don't Fall Down – J.E. Gordon
+- Engineering Mathematics – K.A. Stroud
+- Calculus – Michael Spivak
+- Introduction to Linear Algebra – Gilbert Strang
+- How to Prove It – Daniel Velleman
+- The Feynman Lectures on Physics – Richard Feynman
